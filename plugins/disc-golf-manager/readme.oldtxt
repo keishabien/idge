@@ -1,0 +1,59 @@
+=== Disc Golf Manager ===
+Contributors: GMRobbins
+Author URI: http://msdiscgolf.com/2018/
+Plugin URL: http://msdiscgolf.com/main/disc_golf_admin
+Donate link: http://msdiscgolf.com
+Tags: template, disc, golf, tournament, score, manage, points, series, wordpress, wordpress.org, director, scorecard
+Stable tag: Trunk
+Requires at least: 4.9.1
+Tested up to: 4.9.1
+Requires PHP: 5.2.4
+License: GPLv2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+
+A tournament management system for advertising, scoring, and displaying results for disc golf tournaments!  Plus much more!
+
+== Description ==
+
+The Disc Golf Manager plugin allows tournament directors and promoters of the sport to completely manage disc golf events, including offering player performance statistics.  More details are available at (http://msdiscgolf.com/2018) 
+
+
+== Frequently Asked Questions ==
+
+= How are points allocated ? =
+Points are configurable when creating "Seasons".  The administrator can set points for the following:  Participation, Player within division beaten, and Divisional wins!  
+
+= How are divisions set? =
+Normal divisions are set by default.  They are editable via the administrator.  What "Mixed Doubles"?  No problem!
+
+= What user roles are available? =
+The plugin generates a custom role of "Tournament Director" who has the ability of log in the WordPress dashboard and manage their events
+
+=Do players need to register? =
+
+No.  Besides the administrator, only tournament directors register with the system
+
+= Is there a limit for players? =
+No.  The system will manage as large events or small
+ 
+= Is there a limit for events? =
+No. The system was designed to manage all events.  Weekly minis, special club events, or regional tournaments.  There is no limit.=[Disc Golf Manager has more details at](http://msdiscgolf.com/2018/)=
+
+
+== Other Notes ==
+
+= Shortcodes? =
+[disc_golf_event] ... lists all events
+[disc_golf_future_events] ... lists only upcoming events
+[disc_golf_overview] ... display event results
+[disc_golf_players] ... display of all players
+
+
+== Changelog ==
+
+= 1.0.0 =
+* initial release
+
+== Upgrade Notice ==
+
+The current version of Disc Golf Manager is the initial version.  Please contact is  if you encounter problems.

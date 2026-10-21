@@ -1,0 +1,15 @@
+#disc_golf_filters input[type=text] {
+	display: inline-block;
+	width: auto;
+}
+
+#disc_golf_tables table {
+	width: 100%;
+}
+#disc_golf_tables th {
+	text-align: left;
+}
+#disc_golf_tables td {
+	text-align: left;
+}
+

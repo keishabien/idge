@@ -1,0 +1,49 @@
+#disc_golf_event {
+	margin-bottom: 1em;
+}
+
+#disc_golf_event label {
+	display: inline;
+}
+
+#disc_golf_event label:after {
+	content: ': ';
+}
+
+#disc_golf_event .details {
+	display: none;
+}
+#disc_golf_event .details.show {
+	display: block;
+}
+#disc_golf_event .hide_details {
+	display: none;
+}
+#disc_golf_event .hide_details.show {
+	display: inline;
+}
+#disc_golf_event .show_details {
+	display: none;
+}
+#disc_golf_event .show_details.show {
+	display: inline;
+}
+
+#disc_golf_filters input[type=text] {
+	display: inline-block;
+	width: auto;
+}
+
+#disc_golf_tables td:first-child {
+	padding: 0 0.4em;
+}
+
+#disc_golf_tables table {
+	width: 100%;
+}
+#disc_golf_tables th {
+	text-align: left;
+}
+#disc_golf_tables td {
+	text-align: left;
+}
